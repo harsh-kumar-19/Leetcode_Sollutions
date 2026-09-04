@@ -13,7 +13,7 @@ public:
                 }
                 if(sum < target) j++;
                 else if(sum > target) k--;
-                else return sum;
+                else return result;
             }
         }
         return result;
