@@ -10,7 +10,6 @@ public:
             }
             if(!st.empty()){
                 res[i] = st.top() - i;
-                st.push(i);
             }
             st.push(i);
         }
