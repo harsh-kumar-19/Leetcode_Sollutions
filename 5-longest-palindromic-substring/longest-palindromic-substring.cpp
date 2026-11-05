@@ -7,13 +7,10 @@ private:
         }
         return right - left - 1;
     }
-
 public:
     string longestPalindrome(string s) {
-        int n = s.size();
-        string res = "";
         int left = 0, right = 0;
-        for(int i = 0; i<n; i++){
+        for(int i = 0; i<s.size(); i++){
             int odd = fun(s,i,i);
             int even = fun(s,i,i+1);
             int len = max(odd,even);
