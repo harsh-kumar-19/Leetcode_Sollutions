@@ -15,7 +15,7 @@ public:
             int even = fun(s,i,i+1);
             int len = max(odd,even);
 
-            if(len > (right - left)){
+            if(len > (right - left + 1)){
                 left = i - (len - 1) / 2;
                 right = i + len / 2;
             }
