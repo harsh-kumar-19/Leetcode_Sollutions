@@ -1,11 +1,10 @@
 class Solution {
 public:
     bool checkString(string s) {
+        bool found = false;
         for(int i = 0; i<s.size(); i++){
-            if(s[i] != 'b') continue;
-            for(int j = i + 1; j<s.size(); j++){
-                if(s[j] == 'a') return false;
-            }
+            if(s[i] == 'b') found = true;
+            else if(found) return false;
         }
         return true;
     }
